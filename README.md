@@ -74,7 +74,7 @@ pricing — see the caveats section). Re-run the command yourself to regenerate 
 **Scale check** (500 simulated requests, Zipfian repeat-question traffic — realistic
 for FAQ/support-style RAG traffic):
 - Cache hit rate: 96.2%
-- Cost saved: 99.6% ($0.4525 → $0.0018 simulated spend)
+- Cost saved: 99.6% ($0.4524 → $0.0018 simulated spend)
 - Latency saved: 98.0% (974ms → 19ms average)
 - Tier breakdown: 481 cache / 14 cheap / 4 mid / 1 premium
 
