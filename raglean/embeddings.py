@@ -17,6 +17,8 @@ from sklearn.preprocessing import normalize
 
 
 class BaseEmbedder(ABC):
+    dim: int
+
     @abstractmethod
     def embed(self, texts: list[str]) -> np.ndarray:
         """Return an (n_texts, dim) L2-normalized float32 array."""
